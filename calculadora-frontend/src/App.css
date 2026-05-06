@@ -1,0 +1,12 @@
+.App {
+    text-align: left;
+}
+
+::selection {
+    background: #fc7e00;
+    color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
